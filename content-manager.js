@@ -1793,6 +1793,86 @@ const MANAGER_COURSE = {
           options: ['リーダーひとりが頑張れば組織は強くなる','状態・習慣・未来・結果・会議の5ステップを繰り返し回し、絆徳で人を追い込まずに育てる','厳しく管理して短期間で成果を出す','会議の回数を増やせば成果が最大化する'],
           correct: 1, explanation: '精鋭集団は、状態・習慣・未来・結果・会議の5ステップを何度も繰り返し回してつくります。感謝と感動・絆徳の経営で、人を追い込まずに一人ひとりを育てます。' }
       ]
+    },
+
+    // ========================================
+    // ステップ12: 管理者の在り方（自己点検シート内蔵・6ページ・10問）
+    // ========================================
+    {
+      id: 'mgr-m11',
+      number: 'ステップ 12',
+      title: '管理者の在り方',
+      description: 'スタッフが見ているのは言葉ではなく行動。率先垂範・言行一致・ねぎらいと、自分を外から見る自己点検',
+      lessons: [
+        {
+          title: '管理者に「私的な行動」はない',
+          content: `
+            <h2>&#x1F440; 見られているのは、言葉ではなく行動</h2><p>管理者になると、変わることがあります。自分では「ただの休憩」「ただの用事」のつもりの行動が、まわりからは<strong>メッセージ</strong>として受け取られるようになります。</p><div class="chat-bubble"><div class="speaker">&#x1F4AC; スタッフの心の声</div>「早く上がっていいよって言われたけど、あの人はまだ残ってるしな…」<br>「時間はきちんと守れって言われたけど、自分はよく席を外してるよな」<br>「忙しいのはみんな同じ、って言われてもな…」</div><p>管理者に、まったくの私的な行動というものはありません。休憩の取り方も、席を外す回数も、休みの申請の仕方も、すべてが<strong>「この事業所では、それをしていい」という基準の表明</strong>になります。</p><h3>言葉と行動が食い違ったとき</h3><p>ここが肝心なところです。管理者の言うことと、やっていることが違っていた場合、スタッフは必ず<strong>やっているほう</strong>を基準として採用します。言われたことは忘れますが、見たことは忘れません。</p><div class="diagram-box"><div class="diagram-title">その行動は、こう受け取られている</div><table class="compare-table"><tr><th>管理者の行動</th><th>スタッフが受け取るメッセージ</th></tr><tr><td>時間を守れと言い、自分はよく席を外す</td><td>時間は、立場が上なら守らなくていい</td></tr><tr><td>報告しろと言い、自分の予定は伝えない</td><td>報告は、下から上にするものだ</td></tr><tr><td>チームで助け合えと言い、自分は入らない</td><td>助け合いは、現場だけの話だ</td></tr><tr><td class="highlight-cell">一番大変な場に、自分から入る</td><td class="highlight-cell">この事業所は、そういう場所なんだ</td></tr></table></div><div class="key-point"><strong>&#x1F4A1; 覚えておきたいこと</strong><br>事業所のルールを決めるのは、掲示物でもマニュアルでもありません。<strong>管理者が実際にやっていることが、その事業所のルールになります。</strong>言ったことではなく、やったことが伝わります。</div>
+          `
+        },
+        {
+          title: '自分に許すことは、相手にも許す',
+          content: `
+            <h2>&#x2696; 人が辞めるのは、仕事がきついからではない</h2><p>介護の現場はたしかに大変です。それでも人は、きつさそのものではなかなか辞めません。人が辞めるのは、<strong>基準が二つあると感じたとき</strong>です。</p><div class="key-point"><strong>&#x1F4A1; いちばん大事な原則</strong><br><strong>自分に許すことは、相手にも許す。</strong><br>自分がしていいことは、スタッフがしても当然。これが守られている職場を、人は簡単には離れません。</div><h3>二重基準は、こんな形で現れる</h3><div class="diagram-box"><div class="diagram-title">&#x26A0; 気づかないうちに起きていること</div><table class="compare-table"><tr><th>自分のとき</th><th>スタッフのとき</th></tr><tr><td>用事があるので席を外す</td><td>あの人はよく抜けると気になる</td></tr><tr><td>通院なので普通に休む</td><td>この忙しいときに、といい顔をしない</td></tr><tr><td>予定があるので早めに上がる</td><td>早退の理由を細かく確かめる</td></tr><tr><td>自分は決まった作業に入らない</td><td>分担なんだからやってほしいと言う</td></tr></table></div><p>ひとつずつを見れば、どれも小さなことです。管理者自身にも、それぞれ理由があります。<strong>問題は、自分の理由は自分に見えていて、相手の理由は見えていない</strong>ということです。</p><h3>注意する前に、自分に三つ問う</h3><div class="example-box"><strong>&#x1F3E0; 現場でやってみる</strong><br>スタッフに何かを注意しようと思ったら、口を開く前に自分に聞いてみます。<br>&#9312; <strong>自分は、この一週間で同じことをしていないか</strong><br>&#9313; <strong>自分がそれをしたとき、誰かに一声かけたか</strong><br>&#9314; <strong>同じことを自分がしたら、注意されて納得できるか</strong><br>三つ目に「いや」と思うなら、その注意はまだ早いということです。</div><div class="key-point"><strong>&#x2728; 感謝と感動につなぐ</strong><br>基準がひとつしかない職場では、スタッフは安心して働けます。安心して働ける人だけが、利用者さまに気持ちを向けられます。<strong>公平さは、ケアの質の土台</strong>です。</div>
+          `
+        },
+        {
+          title: '口を出すなら、手も出す',
+          content: `
+            <h2>&#x1F91A; 現場に立たない人の言葉は、届かない</h2><p>管理者の指摘は、たいてい正しいものです。長く見てきた分だけ、気づくことも多い。ところが<strong>正しい指摘が、まったく通らないことがあります</strong>。理由はひとつです。</p><div class="chat-bubble"><div class="speaker">&#x1F4AC; 通らない理由</div>「やっていない人に、言われたくない」</div><p>指摘の中身が正しいかどうかと、受け入れてもらえるかどうかは、別の話です。受け入れてもらえるかを決めているのは、<strong>その人が現場に立っているかどうか</strong>です。</p><h3>「やろうか」と言うことと、実際に入ることは別</h3><p>声をかけるだけで、結局は入らない。これをスタッフは驚くほど正確に見抜きます。一度や二度ではなく積み重なると、<strong>「この人は最初からやる気がないんだ」</strong>という結論が出ます。そしてその結論は、なかなか覆りません。</p><div class="diagram-box"><div class="diagram-title">言葉と行動の距離</div><div class="flow-row"><div class="flow-step gray">やろうか？<br>と声だけかける</div><div class="flow-arrow">&#x2192;</div><div class="flow-step warn">結局、入らない</div><div class="flow-arrow">&#x2192;</div><div class="flow-step gray">形だけの人<br>と見られる</div></div><div class="flow-row"><div class="flow-step">何も言わず<br>先に入る</div><div class="flow-arrow">&#x2192;</div><div class="flow-step alt">一緒に汗をかく</div><div class="flow-arrow">&#x2192;</div><div class="flow-step alt">言葉が届く人<br>になる</div></div></div><h3>役割分担は「残ったものを自分が取る」</h3><p>分担を決める場面は、管理者の在り方がいちばんはっきり出るところです。自分の分を先に決めてから残りを配るのか、みんなの希望を先に聞いて<strong>残ったものを自分が取る</strong>のか。スタッフはここを見ています。</p><div class="example-box"><strong>&#x1F3E0; 現場でやってみる</strong><br>入浴介助、雨の日の送迎、行事の後片づけ、誰もやりたがらない書類。<strong>一番きつい場に、自分の名前を先に書いてみてください。</strong>一度でいい。その一回で、スタッフの見る目が変わります。</div><div class="key-point"><strong>&#x1F4A1; 管理者が現場に立つ、本当の理由</strong><br>手が足りないからではありません。<strong>現場に立っている人の言葉しか、現場には届かない</strong>からです。管理業務が忙しいのは事実です。それでも週にいくらかは現場に立つ。これは業務量の話ではなく、管理者の在り方の話です。</div>
+          `
+        },
+        {
+          title: 'ねぎらいが先、改善は後',
+          content: `
+            <h2>&#x1F64F; その第一声が、次の本気を決める</h2><p>行事や大きな取り組みが終わった直後。管理者が最初に何を言うかで、<strong>次のときにスタッフがどれだけ本気を出すか</strong>が決まります。</p><div class="diagram-box"><div class="diagram-title">終わった直後の、第一声</div><table class="compare-table"><tr><th>&#x274C; 次から本気が消える</th><th>&#x2705; 次も本気になる</th></tr><tr><td>「うまくいかなかったね、反省会だね」</td><td class="highlight-cell">「ありがとう。よくここまでやってくれた」</td></tr><tr><td>いきなり改善点を並べはじめる</td><td class="highlight-cell">誰が何をしてくれたかを、名前を出して言う</td></tr><tr><td>何も言わずに片づけに入る</td><td class="highlight-cell">「疲れたでしょう、あとは私がやります」</td></tr></table></div><p>振り返りは必要です。改善しなければ次はよくなりません。<strong>問題は順番です。</strong>ねぎらいより先に反省を出すと、スタッフに残るのは「あれだけやったのに」という気持ちだけになります。</p><div class="diagram-box"><div class="diagram-title">&#x267B; 正しい順番</div><div class="flow-row"><div class="flow-step alt">&#9312; ねぎらう<br>その日のうちに</div><div class="flow-arrow">&#x2192;</div><div class="flow-step">&#9313; 名前を出す<br>誰が何をしたか</div><div class="flow-arrow">&#x2192;</div><div class="flow-step warn">&#9314; 振り返る<br>日を改めて</div></div></div><h3>見えないところで、やってくれている人がいる</h3><p>行事の準備を、家に持ち帰ってやってくれる人がいます。勤務時間の外です。誰にも言われていません。<strong>それを知らないまま「反省会」と言ってしまうと、その人はもう二度と持ち帰りません。</strong>知らなかったでは済まないので、誰が何をしてくれたかは、意識して見に行く必要があります。</p><h3>決めたことを変えるなら、その分は自分が背負う</h3><p>予定を前倒しする、やり方を変える、追加でやることが増える。管理者にはそれを決める権限があります。<strong>権限とセットになっているのは、変えた分の負担を自分が引き受ける責任です。</strong>決めた人がいちばん動く。それができない変更は、そもそも決めるべきではありません。</p><div class="think-box"><strong>&#x1F4AD; 考えてみましょう</strong><br>直近で自分が決めた変更を、ひとつ思い出してください。<strong>その変更で増えた仕事を、いちばん多く引き受けたのは誰でしたか。</strong>それが自分でなかったなら、次は自分が引き受ける番です。</div><div class="key-point"><strong>&#x2728; 関わる人すべてに感謝と感動を</strong><br>はなひろの経営理念にある「感謝」は、まず<strong>いちばん近くにいるスタッフ</strong>に向けられるものです。目の前の仲間にありがとうを言えない人が、利用者さまに感動を届けることはできません。</div>
+          `
+        },
+        {
+          title: 'ズレは、自分からは見えない',
+          content: `
+            <h2>&#x1F50D; 「自分はできている」がいちばん危ない</h2><p>ここまで読んで、「自分はだいたいできている」と感じた方が多いと思います。それが自然です。<strong>そして、そこがいちばん危ないところ</strong>でもあります。</p><h3>なぜ、自分のズレは見えないのか</h3><p>人には、自分と他人をまったく別の見方で見てしまう性質があります。</p><div class="diagram-box"><div class="diagram-title">同じ行動なのに、見え方が違う</div><table class="compare-table"><tr><th>自分が席を外すとき</th><th>人が席を外すとき</th></tr><tr><td>電話があった、疲れた、少し考えたかった<br><strong>&#x2192; 理由まで見えている</strong></td><td>また抜けた<br><strong>&#x2192; 結果しか見えない</strong></td></tr></table></div><p>自分の行動には、いつも理由がついてきます。だから自分の行動は、自分にはいつも正当に見えます。一方で、他人の行動は結果しか見えません。<strong>この差が、そのまま二重基準になります。</strong>悪気がなくても、こうなります。</p><h3>だから、数で見る</h3><p>気持ちで振り返ると、人は必ず自分に甘くなります。<strong>数字は言い訳が効きません。</strong>そこで、三つのものさしで自分を測ります。</p><div class="diagram-box"><div class="diagram-title">&#x1F4CF; 三つのものさし</div><div class="stat-row"><div class="stat-card"><div class="stat-num">&#x23F1;</div><div class="stat-label"><strong>時間</strong><br>先週、現場に立ったのは何時間？</div></div><div class="stat-card yellow"><div class="stat-num">&#x1F501;</div><div class="stat-label"><strong>回数</strong><br>先週、休憩以外で席を外したのは何回？</div></div><div class="stat-card green"><div class="stat-num">&#x1F464;</div><div class="stat-label"><strong>人数</strong><br>先週、名前を呼んでお礼を言ったのは何人？</div></div></div></div><div class="think-box"><strong>&#x1F4AD; 数える前に、予想を書く</strong><br>先に予想を書いてみてください。「たぶん10時間くらい」「3回くらい」「5人くらい」。そのうえで実際を数えます。<strong>予想と実際の差が、そのまま「自分の見え方」と「現場の見え方」の差</strong>です。差が大きいほど、気づけたことが大きいということです。</div><div class="key-point"><strong>&#x1F4A1; 見えないものは、直せない</strong><br>直せる人と直せない人の違いは、能力ではありません。<strong>自分を外から見る習慣があるかどうか</strong>だけです。次のページの自己点検シートを、正直につけてみてください。誰にも提出しません。自分のためのものです。</div>
+          `
+        },
+        {
+          title: '自己点検シート',
+          content: `
+            <h2>&#x1F4CB; 管理者 自己点検シート</h2><p>これは提出するものではありません。<strong>自分だけが見るもの</strong>です。だから、正直につけてください。よく見せてつけると、意味がまるごとなくなります。</p><p>直近の<strong>1週間</strong>を思い出しながら、当てはまるものにチェックを入れます。</p><div class="diagram-box"><div class="diagram-title">A. 現場に立つ</div><ul style="list-style:none;padding-left:0;margin:0;text-align:left"><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">今週、現場の業務に自分も入った</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">一番人手の要る時間帯に、自分もその場にいた</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">誰もやりたがらない仕事を、自分から引き受けた</label></li></ul></div><div class="diagram-box"><div class="diagram-title">B. 言っていることと、やっていること</div><ul style="list-style:none;padding-left:0;margin:0;text-align:left"><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">今週スタッフに注意したことを、自分自身も守っている</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">自分が席を外すとき、誰かに一声かけている</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">自分の通院や私用と、スタッフのそれを同じ基準で扱っている</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">休みや早退の希望に、いい顔をしないという態度を取らなかった</label></li></ul></div><div class="diagram-box"><div class="diagram-title">C. 役割分担</div><ul style="list-style:none;padding-left:0;margin:0;text-align:left"><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">役割分担表に、自分の名前が現場の仕事として入っている</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">希望を先に聞いて、残ったものを自分が取った</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">「やろうか」と声をかけたことは、実際にやった</label></li></ul></div><div class="diagram-box"><div class="diagram-title">D. ねぎらい</div><ul style="list-style:none;padding-left:0;margin:0;text-align:left"><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">何かが終わった日、その日のうちにお礼を言った</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">誰が何をしてくれたかを、名前を出して伝えた</label></li><li style="padding:7px 0"><label><input type="checkbox" style="width:17px;height:17px;margin-right:9px;vertical-align:-3px">改善の話をする前に、まずねぎらった</label></li></ul></div><div class="diagram-box"><div class="diagram-title">E. 数で振り返る（先に予想、あとで実際）</div><table class="compare-table"><tr><th>項目</th><th>予想</th><th>実際</th></tr><tr><td>先週、現場に立った時間</td><td><input type="text" size="4" style="width:64px"> 時間</td><td><input type="text" size="4" style="width:64px"> 時間</td></tr><tr><td>先週、休憩以外で席を外した回数</td><td><input type="text" size="4" style="width:64px"> 回</td><td><input type="text" size="4" style="width:64px"> 回</td></tr><tr><td>先週、名前を呼んでお礼を言った人数</td><td><input type="text" size="4" style="width:64px"> 人</td><td><input type="text" size="4" style="width:64px"> 人</td></tr></table></div><h3>結果の読み方</h3><div class="key-point"><strong>&#x1F4A1; チェックの数より、Eの「差」を見る</strong><br>A〜Dのチェックが13個中10個ついても、安心してはいけません。見るべきは<strong>Eの予想と実際の差</strong>です。差がいちばん大きかった項目が、自分にいちばん見えていないところです。そこが、スタッフから見えている自分と、自分が思っている自分の、ずれている場所です。</div><div class="think-box"><strong>&#x1F4AD; 最後に、ひとつだけ</strong><br>チェックの付かなかった項目の中から、<strong>来週ひとつだけ</strong>変えることを選んで書いてください。全部を変えようとすると、何も変わりません。<br><br><strong>来週、私が変えること：</strong><br><input type="text" style="width:92%;padding:8px;margin-top:8px"></div><p style="font-size:13px;opacity:0.8">※ このシートは印刷して使えます。パソコンで開いて印刷（Cmd+P / Ctrl+P）すると、手書き用の点検シートになります。手で書くほうが、正直に振り返れます。</p>
+          `
+        }
+      ],
+      quiz: [
+        { question: '管理者の言うことと、やっていることが食い違ったとき、スタッフが基準にするのはどちら？',
+          options: ['管理者が言ったほう','管理者がやっているほう','就業規則に書いてあること','前の管理者のやり方'],
+          correct: 1, explanation: 'スタッフは必ず「やっているほう」を基準として採用します。言われたことは忘れますが、見たことは忘れません。管理者が実際にやっていることが、その事業所のルールになります。' },
+        { question: '「自分に許すことは、相手にも許す」が意味することは？',
+          options: ['自分が休んだ日数の分だけ、相手にも休みを与える','ルールは立場によって使い分けてかまわない','していいことの基準を、自分と相手で同じにする','相手に合わせて、自分の基準を下げていく'],
+          correct: 2, explanation: '人が辞めるのは、仕事がきついからではなく、基準が二つあると感じたときです。自分がしていいことはスタッフがしても当然。基準がひとつの職場を、人は簡単には離れません。' },
+        { question: 'スタッフを注意しようと思ったとき、口を開く前に確かめるべきことは？',
+          options: ['同じことを自分がしたら、注意されて納得できるか','他のスタッフたちも同じように感じているのかどうか','注意するのに人目につかない場所を選べているか','以前にも同じことが起きていなかったかどうか'],
+          correct: 0, explanation: '注意する前に、自分に三つ問います。①自分は同じことをしていないか ②自分がしたとき一声かけたか ③同じことを自分がしたら納得できるか。三つ目に「いや」と思うなら、その注意はまだ早いということです。' },
+        { question: '現場に立たない管理者の指摘が、正しくても通らないのはなぜ？',
+          options: ['指摘している内容そのものが、事実と違っているから','スタッフが反抗的な気持ちになっているから','やっていない人に言われたくない、と思われるから','指摘する回数が少なすぎて伝わらないから'],
+          correct: 2, explanation: '指摘が正しいかどうかと、受け入れてもらえるかどうかは別です。受け入れを決めているのは、その人が現場に立っているかどうか。現場に立っている人の言葉しか、現場には届きません。' },
+        { question: '役割分担を決めるときの、管理者として望ましいやり方は？',
+          options: ['自分の担当を先に決めてから、残りを配っていく','全員に均等に割り振り、自分は調整役に回る','経験の長い人に、まとめて任せてしまう','希望を先に聞いて、残ったものを自分が取る'],
+          correct: 3, explanation: '分担を決める場面は、管理者の在り方がいちばんはっきり出るところです。希望を先に聞いて残ったものを自分が取る。一番きつい場に自分の名前を先に書く一回で、スタッフの見る目が変わります。' },
+        { question: '行事や大きな取り組みが終わった直後、管理者が最初にすべきことは？',
+          options: ['うまくいかなかった点を挙げ、反省会の日程を決める','その日のうちにねぎらい、誰が何をしたかを伝える','次回に向けた計画を、その場で立てて共有する','結果を上長に報告し、指示を仰いでから動く'],
+          correct: 1, explanation: '振り返りは必要ですが、順番が大事です。ねぎらいより先に反省を出すと、残るのは「あれだけやったのに」という気持ちだけ。①ねぎらう ②名前を出す ③日を改めて振り返る、の順です。' },
+        { question: '管理者が予定の前倒しなど「決めたことを変えた」とき、責任の取り方として正しいのは？',
+          options: ['増えた負担を、自分がいちばん多く引き受ける','変更した理由を、ていねいに全員へ説明しておく','スタッフに追加の手当を出すことを約束する','変更は最小限にとどめ、あとは現場に任せる'],
+          correct: 0, explanation: '決める権限とセットになっているのは、変えた分の負担を自分が引き受ける責任です。決めた人がいちばん動く。それができない変更は、そもそも決めるべきではありません。' },
+        { question: '自分のズレが、自分からは見えにくいのはなぜ？',
+          options: ['自分の行動だけ、理由まで見えてしまうから','スタッフが本当のことをなかなか言ってくれないから','管理業務が忙しく、振り返る時間を取れないから','経験が長くなるほど、記憶があいまいになるから'],
+          correct: 0, explanation: '自分の行動には理由がついてくるので、自分にはいつも正当に見えます。他人の行動は結果しか見えません。この差が、悪気がなくてもそのまま二重基準になります。' },
+        { question: '自己点検を「気持ちの振り返り」ではなく、数で行うのはなぜ？',
+          options: ['数字のほうが、記録として残しやすいから','会議でスタッフに見せる資料として使えるから','毎月の会議で報告する必要が出てくるから','気持ちで振り返ると、自分に甘くなるから'],
+          correct: 3, explanation: '気持ちの振り返りでは、人は自分に甘くなります。数字は言い訳が効きません。現場に立った時間・席を外した回数・お礼を言った人数、この三つのものさしで自分を測ります。' },
+        { question: '自己点検シートの、正しい使い方は？',
+          options: ['よく見せてつけ、自信につなげる','スタッフに見せて、評価してもらう','正直につけ、予想と実際の差を見る','チェックの数が多ければ、それ以上見直さない'],
+          correct: 2, explanation: 'このシートは提出するものではなく、自分だけが見るものです。見るべきはチェックの数ではなく、予想と実際の差。差がいちばん大きい項目が、自分にいちばん見えていないところです。' }
+      ]
     }
   ]
 };
